@@ -4,26 +4,35 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>FVSystem: jogos, apps e sites</title>
+<meta name="theme-color" content="#f8580a">
 <meta name="description" content="A FVSystem é uma empresa brasileira de desenvolvimento de jogos, apps e sites.">
 <link rel="icon" href="icone.svg">
 <style>
+  :root { --laranja: #f8580a; --verde: #0e7486; --escuro: #083a45; --queda: min(4.3vw, 3.25rem); }
   * { box-sizing: border-box; }
-  body { margin: 0; font: 18px/1.6 system-ui, sans-serif; background: #fff; color: #1f2440; }
-  header, section, footer { max-width: 62rem; margin: 0 auto; padding: 0 1.25rem; }
-  header { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .25rem 1.5rem; padding-block: 1.5rem; }
-  header strong { font-size: 1.25rem; }
-  nav { display: flex; gap: 1.25rem; }
-  a { color: #2b4bd1; }
-  nav a { color: inherit; }
-  h1 { max-width: 16ch; margin: 0 0 1rem; font-size: clamp(2.2rem, 7vw, 4rem); line-height: 1.08; letter-spacing: -.02em; text-wrap: balance; }
-  h2 { margin: 0 0 1.25rem; font-size: 1.6rem; line-height: 1.25; }
-  h3 { margin: 0; font-size: 1.25rem; line-height: 1.3; }
+  body { margin: 0; font: 18px/1.6 system-ui, sans-serif; background: #fff; color: #17323a; }
+  h1, h2, h3, nav { font-family: Verdana, "DejaVu Sans", system-ui, sans-serif; }
+  .topo > *, section, .pe > * { max-width: 62rem; margin-inline: auto; padding-inline: 1.25rem; }
+  a { color: #0b6474; }
+  /* As faixas inclinadas do logotipo: laranja por fora, verde por dentro. */
+  .topo { background: var(--laranja); color: #fff; position: relative; isolation: isolate; padding-block: 6.5rem 6.5rem; }
+  .topo::before { content: ""; position: absolute; inset: 0; z-index: -1; background: var(--verde); clip-path: polygon(0 2rem, 100% calc(2rem + var(--queda)), 100% calc(100% - 2rem - var(--queda)), 0 calc(100% - 2rem)); }
+  header { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 1.25rem 2rem; }
+  header img { display: block; width: min(100%, 20rem); height: auto; }
+  nav { display: flex; gap: 1.5rem; font-size: 1rem; }
+  nav a { color: #fff; padding-block: .35rem; text-underline-offset: .3em; }
+  h1 { max-width: 16ch; margin: 3.5rem 0 1rem; font-size: clamp(1.9rem, 6vw, 3.4rem); font-weight: 400; line-height: 1.15; letter-spacing: -.02em; text-wrap: balance; }
+  h2 { margin: 0 0 1.5rem; font-size: 1.5rem; font-weight: 400; line-height: 1.3; color: var(--verde); }
+  h2::before { content: "{ " / ""; color: var(--laranja); }
+  h2::after { content: " }" / ""; color: var(--laranja); }
+  h3 { margin: 0; font-size: 1.15rem; line-height: 1.35; }
   p { max-width: 38rem; margin: .4rem 0; }
   section { padding-block: 2.5rem; }
-  .abertura { padding-block: 3rem 2.5rem; }
-  [lang="en"] { color: #5b6080; }
-  .servicos { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 1.75rem; }
-  .servicos > div { border-top: 3px solid #1f2440; padding-top: .9rem; }
+  main section:first-child { padding-top: 3.5rem; }
+  [lang="en"] { color: #4f6a72; }
+  .topo [lang="en"] { color: #dcf0f3; }
+  .servicos { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: 1.75rem; }
+  .servicos > div { border-top: 4px solid var(--laranja); padding-top: .9rem; }
   .jogos { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 1.25rem; }
   .jogo { border-radius: 24px; padding: 1.75rem; }
   .jogo img { display: block; width: 96px; height: 96px; border-radius: 22px; margin-bottom: 1.1rem; }
@@ -31,21 +40,25 @@
   .lumigami { background: #1d2140; color: #fff4dc; }
   .lumigami a { color: #ffd35c; }
   .lumigami [lang="en"] { color: #b9b8d3; }
-  .proximo { border: 2px dashed #b9bdd2; align-content: center; }
-  footer { padding-block: 1.5rem 2.5rem; color: #5b6080; font-size: 1rem; overflow-wrap: anywhere; }
+  .proximo { border: 2px dashed #8fb9c1; align-content: center; }
+  .pe { margin-top: 2rem; background: var(--laranja); position: relative; isolation: isolate; color: #fff; padding-block: 5.5rem 1.75rem; }
+  .pe::before { content: ""; position: absolute; inset: 0; z-index: -1; background: var(--escuro); clip-path: polygon(0 calc(1rem + var(--queda)), 100% 1rem, 100% 100%, 0 100%); }
+  footer { font-size: 1rem; overflow-wrap: anywhere; }
 </style>
 </head>
 <body>
-<header>
-  <strong>FVSystem</strong>
-  <nav><a href="#jogos">Jogos</a><a href="#contato">Contato</a></nav>
-</header>
+<div class="topo">
+  <header>
+    <img src="marca/nome.svg" width="1023" height="263" alt="FVSystem, desenvolvimento web e mobile">
+    <nav><a href="#jogos">Jogos</a><a href="#contato">Contato</a></nav>
+  </header>
+  <div>
+    <h1>Criamos jogos, apps e sites</h1>
+    <p>A FVSystem é uma empresa brasileira de desenvolvimento de software.</p>
+    <p lang="en">FVSystem is a Brazilian software company. We make games, apps and websites.</p>
+  </div>
+</div>
 <main>
-<section class="abertura">
-  <h1>Criamos jogos, apps e sites</h1>
-  <p>A FVSystem é uma empresa brasileira de desenvolvimento de software.</p>
-  <p lang="en">FVSystem is a Brazilian software company. We make games, apps and websites.</p>
-</section>
 <section>
   <h2>O que fazemos</h2>
   <div class="servicos">
@@ -76,6 +89,6 @@
   <p>Dúvidas, sugestões ou propostas? Escreva para <a href="mailto:contato@fvsystem.com.br">contato@fvsystem.com.br</a>.</p>
 </section>
 </main>
-<footer>Lucas e Vivianne Rego Ltda · CNPJ 57.349.097/0001-60</footer>
+<div class="pe"><footer>Lucas e Vivianne Rego Ltda · CNPJ 57.349.097/0001-60</footer></div>
 </body>
 </html>
