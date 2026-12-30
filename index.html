@@ -40,7 +40,16 @@
   .lumigami { background: #1d2140; color: #fff4dc; }
   .lumigami a { color: #ffd35c; }
   .lumigami [lang="en"] { color: #b9b8d3; }
-  .proximo { border: 2px dashed #8fb9c1; align-content: center; }
+  .botao { display: inline-block; margin-top: 1rem; padding: .6rem 1.2rem; border-radius: 999px; font-weight: 600; text-decoration: none; }
+  .botao:hover { text-decoration: underline; text-underline-offset: .2em; }
+  .lumigami .botao { background: #ffd35c; color: #1d2140; }
+  .frostel { background: #c4e5fa; color: #2a1f52; }
+  .frostel a { color: #2a1f52; }
+  .frostel .botao { background: #2a1f52; color: #fff; }
+  .frostel [lang="en"] { color: #4a4272; }
+  .contas { background: #ffc533; color: #17150f; }
+  .contas .botao { background: #17150f; color: #fff; }
+  .contas [lang="en"] { color: #4d4215; }
   .pe { margin-top: 2rem; background: var(--laranja); position: relative; isolation: isolate; color: #fff; padding-block: 5.5rem 1.75rem; }
   .pe::before { content: ""; position: absolute; inset: 0; z-index: -1; background: var(--escuro); clip-path: polygon(0 calc(1rem + var(--queda)), 100% 1rem, 100% 100%, 0 100%); }
   footer { font-size: 1rem; overflow-wrap: anywhere; }
@@ -50,7 +59,7 @@
 <div class="topo">
   <header>
     <img src="marca/nome.svg" width="1023" height="263" alt="FVSystem, desenvolvimento web e mobile">
-    <nav><a href="#jogos">Jogos</a><a href="#contato">Contato</a></nav>
+    <nav><a href="#jogos">Jogos</a><a href="#sites">Sites</a><a href="#contato">Contato</a></nav>
   </header>
   <div>
     <h1>Criamos jogos, apps e sites</h1>
@@ -70,19 +79,33 @@
 <section id="jogos">
   <h2>Nossos jogos</h2>
   <div class="jogos">
+    <article class="jogo frostel">
+      <img src="frostel/icone.png" width="96" height="96" alt="">
+      <h3>Frostel</h3>
+      <p>Leve cada alimento ao lugar certo e junte três iguais para arrumar a geladeira. São 100 fases.</p>
+      <p lang="en">A fridge-sorting puzzle with 100 levels.</p>
+      <a class="botao" href="https://play.google.com/store/apps/details?id=com.fvsystem.frostel" aria-label="Baixar o Frostel no Google Play">Baixar no Google Play</a>
+      <small>Android · <a href="frostel/privacidade.html">Privacidade</a> · <a href="frostel/privacidade.html#en" lang="en" hreflang="en">Privacy</a></small>
+    </article>
     <article class="jogo lumigami">
       <img src="lumigami/icone.png" width="96" height="96" alt="">
       <h3>Lumigami</h3>
       <p>Dobre a folha até ela ficar igual ao alvo. São 60 fases em cinco capítulos.</p>
       <p lang="en">A paper-folding puzzle with 60 levels.</p>
-      <small>Em breve para Android · <a href="lumigami/privacidade.html">Privacidade</a> · <a href="lumigami/privacidade.html#en" lang="en" hreflang="en">Privacy</a></small>
-    </article>
-    <article class="jogo proximo">
-      <h3>Vem mais por aí</h3>
-      <p>Outro jogo já está em desenvolvimento.</p>
-      <p lang="en">Another game is in the works.</p>
+      <a class="botao" href="https://play.google.com/store/apps/details?id=com.fvsystem.lumigami" aria-label="Baixar o Lumigami no Google Play">Baixar no Google Play</a>
+      <small>Android · <a href="lumigami/privacidade.html">Privacidade</a> · <a href="lumigami/privacidade.html#en" lang="en" hreflang="en">Privacy</a></small>
     </article>
   </div>
+</section>
+<section id="sites">
+  <h2>Nossos sites</h2>
+  <article class="jogo contas">
+    <img src="contas-do-trabalho/icone.svg" width="96" height="96" alt="">
+    <h3>Contas do Trabalho</h3>
+    <p>Calculadoras gratuitas para quem é CLT: salário líquido, férias, rescisão, seguro-desemprego e hora extra.</p>
+    <p lang="en">Free pay calculators for employees in Brazil, in Portuguese.</p>
+    <a class="botao" href="https://contasdotrabalho.com.br/">Abrir o site</a>
+  </article>
 </section>
 <section id="contato">
   <h2>Fale com a gente</h2>
