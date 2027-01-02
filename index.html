@@ -33,7 +33,7 @@
   .topo [lang="en"] { color: #dcf0f3; }
   .servicos { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: 1.75rem; }
   .servicos > div { border-top: 4px solid var(--laranja); padding-top: .9rem; }
-  .jogos { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 1.25rem; }
+  .jogos { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 1.25rem; }
   .jogo { border-radius: 24px; padding: 1.75rem; }
   .jogo img { display: block; width: 96px; height: 96px; border-radius: 22px; margin-bottom: 1.1rem; }
   .jogo small { display: block; margin-top: .9rem; font-size: 1rem; }
@@ -51,6 +51,10 @@
   .zomback a { color: #b9f06a; }
   .zomback .botao { background: #b9f06a; color: #12402f; }
   .zomback [lang="en"] { color: #b4d3c0; }
+  .sombra { background: #ffb26b; color: #43200f; }
+  .sombra a { color: #43200f; }
+  .sombra .botao { background: #43200f; color: #fff; }
+  .sombra [lang="en"] { color: #5c3018; }
   .contas { background: #ffc533; color: #17150f; }
   .contas .botao { background: #17150f; color: #fff; }
   .contas [lang="en"] { color: #4d4215; }
@@ -83,6 +87,14 @@
 <section id="jogos">
   <h2>Nossos jogos</h2>
   <div class="jogos">
+    <article class="jogo sombra">
+      <img src="vai-pela-sombra/icone.png" width="96" height="96" alt="">
+      <h3>Vai pela Sombra</h3>
+      <p>Mova o sol, junte as sombras e leve o picolé até o cliente sem derreter. São 60 ruas.</p>
+      <p lang="en">Made in the Shade: a sun and shadow puzzle with 60 streets.</p>
+      <a class="botao" href="https://play.google.com/store/apps/details?id=com.fvsystem.vaipelasombra" aria-label="Baixar o Vai pela Sombra no Google Play">Baixar no Google Play</a>
+      <small>Android · <a href="vai-pela-sombra/privacidade.html">Privacidade</a> · <a href="vai-pela-sombra/privacidade.html#en" lang="en" hreflang="en">Privacy</a></small>
+    </article>
     <article class="jogo zomback">
       <img src="zomback/icone.png" width="96" height="96" alt="">
       <h3>Zomback</h3>
